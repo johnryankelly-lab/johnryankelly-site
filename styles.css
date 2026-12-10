@@ -247,3 +247,10 @@ a.build:hover{color:var(--teal);border-color:var(--teal)}
 @media (max-width:600px){.build-grid{grid-template-columns:1fr}}
 
 blockquote.bq-sm{font-size:clamp(1.45rem,1.1rem + 1.2vw,2.1rem);line-height:1.2;border-left:2px solid var(--gold);padding-left:22px}
+
+/* Press feature */
+.press{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,4vw,64px);align-items:center;margin:clamp(56px,7vw,96px) 0 0;padding-top:clamp(40px,5vw,64px);border-top:1px solid var(--line)}
+.press img{width:100%;height:auto;display:block;border-radius:2px;filter:sepia(.15)}
+.press .tag{color:#4f6f76;margin:0 0 18px}
+.press figcaption > p:last-child{font-size:var(--text-sm);color:#44606a;line-height:1.7;margin:0;max-width:56ch}
+@media (max-width:900px){.press{grid-template-columns:1fr}}
