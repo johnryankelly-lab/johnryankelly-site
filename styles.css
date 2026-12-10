@@ -245,3 +245,5 @@ a.build:hover{color:var(--teal);border-color:var(--teal)}
 .build p:last-child{color:#3f5b64;margin:0;font-size:var(--text-sm);line-height:1.7}
 @media (max-width:900px){.build-grid{grid-template-columns:1fr 1fr}}
 @media (max-width:600px){.build-grid{grid-template-columns:1fr}}
+
+blockquote.bq-sm{font-size:clamp(1.45rem,1.1rem + 1.2vw,2.1rem);line-height:1.2;border-left:2px solid var(--gold);padding-left:22px}
