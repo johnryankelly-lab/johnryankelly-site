@@ -254,3 +254,10 @@ blockquote.bq-sm{font-size:clamp(1.45rem,1.1rem + 1.2vw,2.1rem);line-height:1.2;
 .press .tag{color:#4f6f76;margin:0 0 18px}
 .press figcaption > p:last-child{font-size:var(--text-sm);color:#44606a;line-height:1.7;margin:0;max-width:56ch}
 @media (max-width:900px){.press{grid-template-columns:1fr}}
+
+.award-x{display:grid;grid-template-columns:120px 1fr;gap:22px;align-items:start}
+.award-x img{width:120px;height:auto;display:block;border-radius:2px}
+.award-x p{margin:0 0 10px}
+.award-x .award-q{font-family:var(--display);font-size:1.12rem;line-height:1.4;color:var(--ink)}
+.award-x .award-c{font-size:.8rem;color:#56727a;margin:0}
+@media (max-width:480px){.award-x{grid-template-columns:1fr;gap:16px}.award-x img{width:110px}}
