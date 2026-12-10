@@ -267,3 +267,6 @@ blockquote.bq-sm{font-size:clamp(1.45rem,1.1rem + 1.2vw,2.1rem);line-height:1.2;
   .tl li:nth-child(2n){border-right:0;margin-right:0}
   .tl li:last-child{grid-column:1/-1}
 }
+
+/* LinkedIn feed */
+.li-feed{min-height:240px}
